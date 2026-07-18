@@ -1,0 +1,19 @@
+{
+  "Vue 3 SFC (script setup + ts)": {
+    "scope": "vue",
+    "prefix": "v3",
+    "body": [
+      "<script setup lang=\"ts\">",
+      "$1",
+      "</script>",
+      "",
+      "<template>",
+      "\t$2",
+      "</template>",
+      "",
+      "<style scoped>$0</style>",
+      ""
+    ],
+    "description": "Vue 3 single-file component boilerplate: <script setup lang=\"ts\"> + template + scoped style"
+  }
+}
