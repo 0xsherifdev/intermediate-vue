@@ -23,8 +23,8 @@ const lastName = defineModel<string>('lastName')
     <label class="label" :for="id">
       <span class="label-text font-medium">{{ label }}</span>
     </label>
-    <input :id="id" v-model="firstName" class="input input-bordered w-full" type="text" />
-    <input :id="id" v-model="lastName" class="input input-bordered w-full" type="text" />
+    <input :id="id" v-model="firstName" class="input input-bordered w-full" type="text" v-bind="$attrs" />
+    <input :id="id" v-model="lastName" class="input input-bordered w-full" type="text" v-bind="$attrs" />
   </div>
 </template>
 
